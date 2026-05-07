@@ -1,0 +1,20 @@
+name = "coder_generator"
+version = "0.1.0"
+description = "Generate JSON encoders and decoders for Gleam types."
+licences = ["MIT"]
+repository = { type = "github", user = "janwirth", repo = "gleam-coder-generator" }
+links = [
+  { title = "Hex", href = "https://hex.pm/packages/coder_generator" },
+  { title = "Docs", href = "https://hexdocs.pm/coder_generator/" },
+]
+
+target = "erlang"
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+glance = ">= 6.0.0 and < 7.0.0"
+simplifile = ">= 2.4.0 and < 3.0.0"
+argv = ">= 1.0.2 and < 2.0.0"
+
+[dev_dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"
